@@ -1,0 +1,19 @@
+{
+  "country": "France",
+  "election": { "name": "Présidentielle", "year": 2027, "slug": "france-2027" },
+  "candidates": [
+    { "id": "claire-martin", "name": "Claire Martin", "party": "Cap Commun", "color": "#1b6b68", "avatar": "CM", "positions": { "economy": [1, 1], "ecology": [1, 1], "security": [1, 0, 1] } },
+    { "id": "julien-robert", "name": "Julien Robert", "party": "Avenir France", "color": "#d87245", "avatar": "JR", "positions": { "economy": [0, 1], "ecology": [0, 1], "security": [1, 1, 1] } },
+    { "id": "amina-benali", "name": "Amina Benali", "party": "Le Pacte", "color": "#315a93", "avatar": "AB", "positions": { "economy": [1, 0], "ecology": [1, 1], "security": [0, 1, 0] } }
+  ],
+  "proposals": [
+    { "id": "eco-1", "theme": "Économie", "themeId": "economy", "statement": "Réduire les cotisations sur les premiers salaires pour augmenter le revenu net." },
+    { "id": "eco-2", "theme": "Économie", "themeId": "economy", "statement": "Créer un impôt minimum commun à toutes les grandes entreprises." },
+    { "id": "eco-3", "theme": "Économie", "themeId": "economy", "statement": "Investir 20 milliards d'euros dans la réindustrialisation des territoires." },
+    { "id": "eco-4", "theme": "Économie", "themeId": "economy", "statement": "Expérimenter la semaine de quatre jours dans les services publics." },
+    { "id": "eco-5", "theme": "Économie", "themeId": "economy", "statement": "Conditionner les aides publiques à des engagements sociaux vérifiables." },
+    { "id": "eco-6", "theme": "Écologie", "themeId": "ecology", "statement": "Accélérer la rénovation énergétique des logements avec un accompagnement public." },
+    { "id": "eco-7", "theme": "Écologie", "themeId": "ecology", "statement": "Interdire les véhicules les plus polluants dans les centres-villes en 2030." },
+    { "id": "eco-8", "theme": "Sécurité", "themeId": "security", "statement": "Renforcer la présence humaine et la médiation dans les transports publics." }
+  ]
+}
